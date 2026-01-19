@@ -1,0 +1,24 @@
+# Secrets
+COMMAND_API_OPENAI.txt
+
+# Old app folder
+app/
+
+# Archives and PDFs
+*.zip
+*.pdf
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Virtual environment
+.venv/
+
+# Generated docs and input data
+docs/
+receipts/
+
